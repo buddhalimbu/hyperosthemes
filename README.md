@@ -7,7 +7,7 @@ An Android app that turns the home screen, notification panel, Control Centre an
 - Works on Android 9 and newer. The bending glass edges need Android 13 or newer.
 
 ## Get the APK
-Open the **Actions** tab, pick the newest green **Build APK** run, and download **NexaOS-apk**.
+Open the **latest-build** branch and download **NexaOS.apk**. Test pictures of the same build are next to it.
 
 ## Folders
 - `app/`: the app (Kotlin)

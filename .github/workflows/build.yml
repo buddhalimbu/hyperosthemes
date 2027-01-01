@@ -2,10 +2,11 @@ name: Build APK
 
 on:
   push:
+    branches-ignore: [latest-build]
   workflow_dispatch:
 
 permissions:
-  contents: read
+  contents: write
 
 jobs:
   build:
@@ -57,3 +58,13 @@ jobs:
         with:
           name: screens
           path: shots
+      # One branch that only ever holds the newest APK and its test pictures.
+      - name: Publish to the latest-build branch
+        if: always()
+        run: |
+          mkdir out && cp NexaOS.apk out/ && cp shots/*.txt out/ || true
+          sudo apt-get install -y -qq imagemagick >/dev/null
+          for f in shots/*.png; do convert "$f" -resize 720x -quality 88 "out/$(basename "$f" .png).jpg" || true; done
+          cd out && git init -q -b latest-build && git add -A
+          git -c user.name=github-actions -c user.email=github-actions@github.com commit -qm "Build ${{ github.run_number }} from ${{ github.sha }}"
+          git push -qf "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" latest-build
