@@ -25,6 +25,9 @@ prefs() { # theme mode
   adb shell cmd notification disallow_listener $P/$P.NexaListener
   adb shell cmd notification allow_listener $P/$P.NexaListener
 }
+# The first start on a fresh emulator is slow, so warm up once.
+prefs emerald 2; adb shell input keyevent HOME; sleep 15
+for x in 5 5; do adb shell input swipe $((W/x)) 8 $((W/x)) $((H*6/10)) 350; sleep 6; adb shell input keyevent BACK; sleep 2; done
 for t in emerald sunset ice; do for m in 2 1; do
   prefs $t $m
   n=${t}_$([ $m = 2 ] && echo dark || echo light)
@@ -50,10 +53,12 @@ for t in emerald sunset ice; do
   prefs $t 2; adb shell input keyevent HOME; sleep 6
   adb shell input keyevent POWER; sleep 4; adb shell input keyevent POWER; sleep 3; shot y_${t}_lock
   adb shell input swipe $((W/2)) $((H*8/10)) $((W/2)) $((H*2/10)) 250; sleep 3; shot y_${t}_pin
+  adb shell dumpsys window | grep -iE "mCurrentFocus|isKeyguardShowing|showing=" | head -4 >> shots/windows.txt
+  adb shell input swipe $((W/2)) $((H*8/10)) $((W/2)) $((H*2/10)) 250; sleep 2
   adb shell input text 1234; adb shell input keyevent ENTER; sleep 3; shot y_${t}_unlocked
 done
 adb shell dumpsys window windows | grep -i "nexa" > shots/windows.txt
 adb logcat -d -v brief AndroidRuntime:E '*:S' > shots/crashes.txt
-adb logcat -d -v time | grep -i "nexa" | tail -600 > shots/log.txt
+adb logcat -d -v time | grep -i "nexa" | grep -v Transition | tail -700 > shots/log.txt
 ls -la shots; echo "--- crashes"; cat shots/crashes.txt | head -60
 exit 0

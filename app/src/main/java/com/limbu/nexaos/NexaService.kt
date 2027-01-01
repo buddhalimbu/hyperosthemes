@@ -36,7 +36,7 @@ class NexaService : IslandAccessibilityService() {
             when (i.action) {
                 Intent.ACTION_SCREEN_OFF -> { panels.close(false); panels.update(); for (t in longArrayOf(700, 1800, 5500)) main.postDelayed(lockSoon, t) }
                 Intent.ACTION_SCREEN_ON -> { lockSoon.run(); main.postDelayed({ panels.update() }, 300) }
-                Intent.ACTION_USER_PRESENT -> { main.removeCallbacks(lockSoon); if (!kg.isKeyguardLocked) LockActivity.finishAll(); main.postDelayed({ panels.update() }, 150) }
+                Intent.ACTION_USER_PRESENT -> { main.removeCallbacks(lockSoon); LockActivity.finishAll(); for (x in longArrayOf(150, 900)) main.postDelayed({ panels.update() }, x) }
             }
         }
     }

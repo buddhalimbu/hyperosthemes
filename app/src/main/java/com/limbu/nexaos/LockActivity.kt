@@ -9,6 +9,7 @@ import android.content.Context
 import android.content.Intent
 import android.content.IntentFilter
 import android.os.Bundle
+import android.util.Log
 import android.view.MotionEvent
 import android.view.View
 import android.view.WindowManager
@@ -47,14 +48,22 @@ class LockActivity : Activity() {
 
     override fun onResume() { super.onResume(); v.reset() }
 
+    /**
+     * Asks Android for its PIN, pattern or fingerprint screen. If that screen has not appeared
+     * after a moment, this page closes itself, so Android's own lock screen is always reachable.
+     */
     fun unlock(then: (() -> Unit)? = null) {
         val k = getSystemService(KeyguardManager::class.java)
         if (!k.isKeyguardLocked) { finish(); then?.invoke(); return }
-        k.requestDismissKeyguard(this, object : KeyguardManager.KeyguardDismissCallback() {
-            override fun onDismissSucceeded() { finish(); then?.invoke() }
-            override fun onDismissCancelled() { v.reset() }
-            override fun onDismissError() { finish() }
-        })
+        Log.i("NexaLock", "asking Android to unlock")
+        try {
+            k.requestDismissKeyguard(this, object : KeyguardManager.KeyguardDismissCallback() {
+                override fun onDismissSucceeded() { Log.i("NexaLock", "unlocked"); finish(); then?.invoke() }
+                override fun onDismissCancelled() { Log.i("NexaLock", "cancelled"); v.reset() }
+                override fun onDismissError() { Log.i("NexaLock", "error"); finish() }
+            })
+        } catch (_: Exception) { finish(); return }
+        v.postDelayed({ if (!isFinishing && hasWindowFocus()) { Log.i("NexaLock", "no PIN screen appeared, stepping aside"); finish() } }, 1100)
     }
 
     @Deprecated("Deprecated in Java")
