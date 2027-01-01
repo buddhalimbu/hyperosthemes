@@ -49,6 +49,9 @@ class NexaService : IslandAccessibilityService() {
         registerReceiver(screen, IntentFilter().apply { addAction(Intent.ACTION_SCREEN_OFF); addAction(Intent.ACTION_SCREEN_ON); addAction(Intent.ACTION_USER_PRESENT) })
         Cfg.listen(again)
         Sys.watchTorch(this) {}
+        // Get the wallpaper, blur and icon list ready, so the first swipe is not slow.
+        val s = android.graphics.Point().also { @Suppress("DEPRECATION") getSystemService(android.view.WindowManager::class.java).defaultDisplay.getRealSize(it) }
+        Thread { try { Icons.init(this); Look.get(this, minOf(s.x, s.y), maxOf(s.x, s.y)) } catch (_: Throwable) {} }.start()
     }
 
     private val kg by lazy { getSystemService(KeyguardManager::class.java) }

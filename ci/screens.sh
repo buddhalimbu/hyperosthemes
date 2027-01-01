@@ -28,13 +28,11 @@ prefs() { # theme mode
 for t in emerald sunset ice; do for m in 2 1; do
   prefs $t $m
   n=${t}_$([ $m = 2 ] && echo dark || echo light)
-  adb shell input keyevent HOME; sleep 7; shot ${n}_1home
+  adb shell input keyevent HOME; sleep 10; shot ${n}_1home
   adb shell input swipe $((W/5)) 8 $((W/5)) $((H*6/10)) 350; sleep 2; shot ${n}_2notifications
   adb shell input keyevent BACK; sleep 1
   adb shell input swipe $((W*4/5)) 8 $((W*4/5)) $((H*6/10)) 350; sleep 2; shot ${n}_3control
   adb shell input keyevent BACK; sleep 1
-  adb shell input keyevent POWER; sleep 2; adb shell input keyevent POWER; sleep 2; shot ${n}_4lock
-  adb shell input swipe $((W/2)) $((H*8/10)) $((W/2)) $((H*2/10)) 250; sleep 2
 done; done
 adb shell input keyevent HOME; sleep 1; shot x0_afterunlock
 adb shell input swipe $((W/2)) $((H*6/10)) $((W/2)) $((H*2/10)) 200; sleep 2; shot x1_library
@@ -45,6 +43,15 @@ adb shell input swipe $((W/8)) $((H*33/100)) $((W/8)) $((H*33/100)) 900; sleep 1
 adb shell input keyevent HOME; sleep 1
 adb shell am start -n $P/.CustomiseActivity >/dev/null; sleep 4; shot x4_customise
 for i in 5 6 7 8; do adb shell input swipe $((W/2)) $((H*8/10)) $((W/2)) $((H*2/10)) 300; sleep 2; shot x${i}_customise; done
+# Lock screen with a real PIN: picture, swipe up to Android's own PIN screen, unlock.
+adb shell locksettings set-disabled false
+adb shell locksettings set-pin 1234
+for t in emerald sunset ice; do
+  prefs $t 2; adb shell input keyevent HOME; sleep 6
+  adb shell input keyevent POWER; sleep 4; adb shell input keyevent POWER; sleep 3; shot y_${t}_lock
+  adb shell input swipe $((W/2)) $((H*8/10)) $((W/2)) $((H*2/10)) 250; sleep 3; shot y_${t}_pin
+  adb shell input text 1234; adb shell input keyevent ENTER; sleep 3; shot y_${t}_unlocked
+done
 adb shell dumpsys window windows | grep -i "nexa" > shots/windows.txt
 adb logcat -d -v brief AndroidRuntime:E '*:S' > shots/crashes.txt
 adb logcat -d -v time | grep -i "nexa" | tail -600 > shots/log.txt
