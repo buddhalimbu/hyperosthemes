@@ -1,0 +1,17 @@
+  Window #2 Window{2e97dc7 u0 NexaOS strip}:
+    mOwnerUid=10192 showForAllUsers=false package=com.limbu.nexaos appop=NONE
+    WindowStateAnimator{9e772a2 NexaOS strip}:
+      mSurface=Surface(name=NexaOS strip)/@0x7c55b33
+  Window #10 Window{e62adf2 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}:
+    mOwnerUid=10192 showForAllUsers=false package=com.limbu.nexaos appop=NONE
+    mBaseLayer=21000 mSubLayer=0    mToken=ActivityRecord{675a617 u0 com.limbu.nexaos/.HomeActivity t21}
+    mActivityRecord=ActivityRecord{675a617 u0 com.limbu.nexaos/.HomeActivity t21}
+    WindowStateAnimator{8dc8f15 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}:
+      mSurface=Surface(name=com.limbu.nexaos/com.limbu.nexaos.HomeActivity)/@0x1864c08
+  imeLayeringTarget in display# 0 Window{e62adf2 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+  imeInputTarget in display# 0 Window{e62adf2 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+  imeControlTarget in display# 0 Window{e62adf2 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+     topApp=ActivityRecord{675a617 u0 com.limbu.nexaos/.HomeActivity t21}
+     snapshot=TaskSnapshot{ mId=1798772275964 mCaptureTime=306726864255 mTopActivityComponent=com.limbu.nexaos/.HomeActivity mSnapshot=android.hardware.HardwareBuffer@4722c82 (864x1920) mColorSpace=sRGB IEC61966-2.1 (id=0, model=RGB) mOrientation=1 mRotation=0 mTaskSize=Point(1080, 2400) mContentInsets=[0,128][0,63] mLetterboxInsets=[0,0][0,0] mIsLowResolution=false mIsRealSnapshot=true mWindowingMode=1 mAppearance=0 mIsTranslucent=false mHasImeSurface=false
+     topApp=ActivityRecord{675a617 u0 com.limbu.nexaos/.HomeActivity t21}
+     snapshot=TaskSnapshot{ mId=1798772275975 mCaptureTime=306772593279 mTopActivityComponent=com.limbu.nexaos/.HomeActivity mSnapshot=android.hardware.HardwareBuffer@cb8bf93 (864x1920) mColorSpace=sRGB IEC61966-2.1 (id=0, model=RGB) mOrientation=1 mRotation=0 mTaskSize=Point(1080, 2400) mContentInsets=[0,128][0,63] mLetterboxInsets=[0,0][0,0] mIsLowResolution=false mIsRealSnapshot=true mWindowingMode=1 mAppearance=0 mIsTranslucent=false mHasImeSurface=false

@@ -1,0 +1,700 @@
+01-01 02:53:37.215 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:53:37.234 I/ActivityManager(  521): Start proc 3051:com.limbu.nexaos/u0a192 for service {com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:53:37.399 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:53:37.409 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:53:37.600 I/om.limbu.nexaos( 3051): Late-enabling -Xcheck:jni
+01-01 02:53:37.614 I/om.limbu.nexaos( 3051): Using CollectorTypeCC GC.
+01-01 02:53:37.615 W/om.limbu.nexaos( 3051): Unexpected CPU variant for x86: x86_64.
+01-01 02:53:37.615 W/om.limbu.nexaos( 3051): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:53:37.696 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:53:37.701 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:53:37.703 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:53:37.705 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:53:38.083 W/ziparchive( 3051): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:53:38.117 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:53:38.153 W/ziparchive( 3051): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:53:38.273 D/nativeloader( 3051): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:53:38.393 V/GraphicsEnvironment( 3051): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:53:38.393 V/GraphicsEnvironment( 3051): com.limbu.nexaos is not listed in per-application setting
+01-01 02:53:38.502 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:53:38.644 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:53:39.500 D/CoreBackPreview(  521): Window{5c67862 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1e761a3, mPriority=0, mIsAnimationCallback=false}
+01-01 02:53:40.388 W/om.limbu.nexaos( 3051): Long monitor contention with owner Thread-3 (3252) at com.limbu.nexaos.Look com.limbu.nexaos.Look$Companion.get(android.content.Context, int, int)(Look.kt:133) waiters=0 in com.limbu.nexaos.Look com.limbu.nexaos.Look$Companion.get(android.content.Context, int, int) for 839ms
+01-01 02:53:40.395 I/AiAiEcho( 1660): AppFetcherImplV2 updateApps package:[com.limbu.nexaos], userId:[0], reason:[package is added.].
+01-01 02:53:41.696 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:53:41.768 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +3s346ms
+01-01 02:53:41.968 D/CoreBackPreview(  521): Window{d8bcaf8 u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@1e9c466, mPriority=0, mIsAnimationCallback=false}
+01-01 02:53:42.157 I/ImeTracker(  521): com.limbu.nexaos:5ed0e08d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:53:42.161 I/ImeTracker(  521): com.limbu.nexaos:5ed0e08d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:53:42.232 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:53:43.851 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:53:43.851 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:53:46.861 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:53:47.656 W/om.limbu.nexaos( 3051): Cleared Reference was only reachable from finalizer (only reported once)
+01-01 02:53:52.138 I/BlockstoreStorage( 1441): Clearing Blockstore Data for package com.limbu.nexaos [CONTEXT service_id=258 ]
+01-01 02:53:52.231 W/InputManager-JNI(  521): Input channel object 'd8bcaf8 NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:53:52.274 I/WindowManager(  521): setOnBackInvokedCallback(): No window state for package:com.limbu.nexaos
+01-01 02:53:52.689 I/FontLog ( 1407): Package com.limbu.nexaos has no metadata [CONTEXT service_id=132 ]
+01-01 02:53:55.547 I/ImeTracker(  521): com.limbu.nexaos:98b4b16d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:53:55.552 I/ImeTracker(  521): com.limbu.nexaos:98b4b16d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:53:55.675 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:00.250 I/om.limbu.nexaos( 3051): NativeAlloc concurrent copying GC freed 38430(1893KB) AllocSpace objects, 0(0B) LOS objects, 49% free, 2572KB/5144KB, paused 1.817ms,7us total 136.310ms
+01-01 02:54:09.102 I/ImeTracker(  521): com.limbu.nexaos:e305329d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:54:09.103 I/ImeTracker(  521): com.limbu.nexaos:e305329d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:09.110 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:11.196 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 4748
+01-01 02:54:11.196 I/ActivityManager(  521): Killing 3051:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 4748
+01-01 02:54:11.216 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:11.216 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:11.217 W/ActivityTaskManager(  521): Force removing ActivityRecord{6e28ab6 u0 com.limbu.nexaos/.HomeActivity t9 f}}: app died, no saved state
+01-01 02:54:11.239 I/ImeTracker(  521): com.limbu.nexaos:d61e712a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:54:11.244 I/ImeTracker(  521): com.limbu.nexaos:d61e712a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:11.250 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:54:11.254 I/WindowManager(  521): WIN DEATH: Window{5c67862 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:54:11.255 W/InputManager-JNI(  521): Input channel object '5c67862 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:54:11.268 V/ActivityManager(  521): Got obituary of 3051:com.limbu.nexaos
+01-01 02:54:11.271 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:11.278 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:11.278 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:54:11.297 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:54:11.319 I/ActivityManager(  521): Start proc 4754:com.limbu.nexaos/u0a192 for service {com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:11.392 I/om.limbu.nexaos( 4754): Late-enabling -Xcheck:jni
+01-01 02:54:11.448 I/om.limbu.nexaos( 4754): Using CollectorTypeCC GC.
+01-01 02:54:11.454 W/om.limbu.nexaos( 4754): Unexpected CPU variant for x86: x86_64.
+01-01 02:54:11.454 W/om.limbu.nexaos( 4754): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:54:11.575 W/ziparchive( 4754): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:54:11.577 W/ziparchive( 4754): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:54:11.599 D/nativeloader( 4754): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:54:11.617 V/GraphicsEnvironment( 4754): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:54:11.617 V/GraphicsEnvironment( 4754): com.limbu.nexaos is not listed in per-application setting
+01-01 02:54:11.780 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:54:11.782 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:54:11.858 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:54:11.859 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:54:11.859 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:11.859 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:54:11.885 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:11.934 D/CoreBackPreview(  521): Window{b426041 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f0c7804, mPriority=0, mIsAnimationCallback=false}
+01-01 02:54:11.958 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{5c67862 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:54:11.999 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:54:11.999 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:54:12.595 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:54:12.596 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +1s370ms
+01-01 02:54:12.596 V/WindowManager(  521):     info={id=9 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{52fff2e Task{4af1eca #10 type=home A=10192:com.limbu.nexaos.home}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=10)/@0xead0a73 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{4ea858d Task{443a8e #9 type=home A=10192:com.limbu.nexaos.home}}} m=CLOSE f=NONE leash=Surface(name=Task=9)/@0x66f56e2 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:54:12.729 D/CoreBackPreview(  521): Window{7aa54c7 u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@99f3319, mPriority=0, mIsAnimationCallback=false}
+01-01 02:54:12.924 I/ImeTracker(  521): com.limbu.nexaos:fa00cea8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:54:12.924 I/ImeTracker(  521): com.limbu.nexaos:fa00cea8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:12.991 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:12.992 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{5c67862 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:54:13.151 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{5c67862 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:54:18.489 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:18.489 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:54:21.267 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:54:23.526 I/NexaPanel( 4754): swipe cancelled by Android after 85.91992 px, begun=false
+01-01 02:54:23.564 W/om.limbu.nexaos( 4754): Cleared Reference was only reachable from finalizer (only reported once)
+01-01 02:54:23.584 D/CoreBackPreview(  521): Window{ba64f86 u0 NexaOS panel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@851913f, mPriority=0, mIsAnimationCallback=false}
+01-01 02:54:26.231 I/ImeTracker(  521): com.limbu.nexaos:1972934d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:54:26.231 I/ImeTracker(  521): com.limbu.nexaos:1972934d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:26.250 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:29.869 D/CoreBackPreview(  521): Window{ba64f86 u0 NexaOS panel}: Setting back callback null
+01-01 02:54:29.872 W/InputManager-JNI(  521): Input channel object 'ba64f86 NexaOS panel (client)' was disposed without first being removed with the input manager!
+01-01 02:54:29.898 I/ImeTracker(  521): com.limbu.nexaos:464c2443: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:54:29.898 I/ImeTracker(  521): com.limbu.nexaos:464c2443: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:29.930 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:30.376 I/NexaPanel( 4754): swipe cancelled by Android after 90.01172 px, begun=false
+01-01 02:54:30.393 D/CoreBackPreview(  521): Window{f79f246 u0 NexaOS panel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@19d059, mPriority=0, mIsAnimationCallback=false}
+01-01 02:54:32.030 I/ImeTracker(  521): com.limbu.nexaos:d30db0db: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:54:32.030 I/ImeTracker(  521): com.limbu.nexaos:d30db0db: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:32.035 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:35.761 I/ImeTracker(  521): com.limbu.nexaos:ff1ecbf1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:54:35.761 I/ImeTracker(  521): com.limbu.nexaos:ff1ecbf1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:35.817 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:35.822 D/CoreBackPreview(  521): Window{f79f246 u0 NexaOS panel}: Setting back callback null
+01-01 02:54:35.822 W/InputManager-JNI(  521): Input channel object 'f79f246 NexaOS panel (client)' was disposed without first being removed with the input manager!
+01-01 02:54:35.833 I/ImeTracker( 4754): com.limbu.nexaos:cc56757d: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+01-01 02:54:35.833 I/ImeTracker( 4754): com.limbu.nexaos:cc56757d: onFailed at PHASE_CLIENT_VIEW_SERVED
+01-01 02:54:36.028 I/ImeTracker(  521): com.limbu.nexaos:78c31e0e: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:54:36.029 I/ImeTracker(  521): com.limbu.nexaos:78c31e0e: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:36.030 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:36.338 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 5062
+01-01 02:54:36.346 I/ActivityManager(  521): Killing 4754:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 5062
+01-01 02:54:36.348 W/InputManager-JNI(  521): Input channel object '7aa54c7 NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:54:36.351 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:36.351 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:36.352 W/ActivityTaskManager(  521): Force removing ActivityRecord{38bc91f u0 com.limbu.nexaos/.HomeActivity t10 f}}: app died, no saved state
+01-01 02:54:36.394 I/ImeTracker(  521): com.limbu.nexaos:a730b8f3: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:54:36.394 I/ImeTracker(  521): com.limbu.nexaos:a730b8f3: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:36.402 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:54:36.404 I/WindowManager(  521): WIN DEATH: Window{b426041 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:54:36.405 W/InputManager-JNI(  521): Input channel object 'b426041 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:54:36.484 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:36.484 W/ActivityManager(  521): ProcessRecord{ae67aed 0:com.limbu.nexaos/u0a192} is attached to a previous process 4754
+01-01 02:54:36.485 W/ActivityManager(  521): ProcessRecord{ae67aed 0:com.limbu.nexaos/u0a192} is attached to a previous process 4754
+01-01 02:54:36.488 V/ActivityManager(  521): Got obituary of 4754:com.limbu.nexaos
+01-01 02:54:36.500 I/om.limbu.nexaos( 5080): Late-enabling -Xcheck:jni
+01-01 02:54:36.506 I/ActivityManager(  521): Start proc 5080:com.limbu.nexaos/u0a192 for top-activity {com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:54:36.521 I/om.limbu.nexaos( 5080): Using CollectorTypeCC GC.
+01-01 02:54:36.521 W/om.limbu.nexaos( 5080): Unexpected CPU variant for x86: x86_64.
+01-01 02:54:36.521 W/om.limbu.nexaos( 5080): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:54:36.595 W/ziparchive( 5080): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:54:36.595 W/ziparchive( 5080): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:54:36.631 D/nativeloader( 5080): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:54:36.648 V/GraphicsEnvironment( 5080): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:54:36.648 V/GraphicsEnvironment( 5080): com.limbu.nexaos is not listed in per-application setting
+01-01 02:54:36.844 D/CoreBackPreview(  521): Window{c7372f3 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@9f8a63f, mPriority=0, mIsAnimationCallback=false}
+01-01 02:54:36.871 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{b426041 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:54:37.020 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:54:37.020 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:54:37.069 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:54:37.069 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:54:37.069 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:37.069 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:54:37.154 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:54:37.331 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:37.331 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:54:37.502 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:54:37.525 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +1s102ms
+01-01 02:54:37.525 V/WindowManager(  521):     info={id=10 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{86bfc1c Task{ecf8e9d #11 type=home A=10192:com.limbu.nexaos.home}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=11)/@0x928b95f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{52fff2e Task{4af1eca #10 type=home A=10192:com.limbu.nexaos.home}}} m=CLOSE f=NONE leash=Surface(name=Task=10)/@0xead0a73 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:54:37.571 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:54:37.612 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:37.662 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:54:38.047 D/CoreBackPreview(  521): Window{24da03b u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@42ac25e, mPriority=0, mIsAnimationCallback=false}
+01-01 02:54:38.178 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{b426041 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:54:38.324 W/InputManager-JNI(  521): Input channel object '24da03b NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:54:39.164 I/ImeTracker(  521): com.limbu.nexaos:fdafb992: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:54:39.164 I/ImeTracker(  521): com.limbu.nexaos:fdafb992: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:39.214 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:39.226 I/WindowManager(  521): setOnBackInvokedCallback(): No window state for package:com.limbu.nexaos
+01-01 02:54:41.725 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:41.725 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:54:46.488 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:54:49.781 I/ImeTracker(  521): com.limbu.nexaos:40a4c12a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:54:49.781 I/ImeTracker(  521): com.limbu.nexaos:40a4c12a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:49.797 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:52.212 I/om.limbu.nexaos( 5080): NativeAlloc concurrent copying GC freed 42847(2186KB) AllocSpace objects, 12(1780KB) LOS objects, 49% free, 2512KB/5024KB, paused 17.040ms,37us total 164.963ms
+01-01 02:54:58.683 I/ImeTracker(  521): com.limbu.nexaos:f4948da5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:54:58.684 I/ImeTracker(  521): com.limbu.nexaos:f4948da5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:58.758 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:54:59.613 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 5561
+01-01 02:54:59.706 I/ActivityManager(  521): Killing 5080:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 5561
+01-01 02:54:59.707 W/ActivityTaskManager(  521): Force removing ActivityRecord{1ba0974 u0 com.limbu.nexaos/.HomeActivity t11 f}}: app died, no saved state
+01-01 02:54:59.730 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:59.736 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:54:59.756 I/ImeTracker(  521): com.limbu.nexaos:9c97ee82: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:54:59.757 I/ImeTracker(  521): com.limbu.nexaos:9c97ee82: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:54:59.855 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:54:59.872 I/WindowManager(  521): WIN DEATH: Window{c7372f3 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:54:59.872 W/InputManager-JNI(  521): Input channel object 'c7372f3 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:54:59.890 W/ActivityManager(  521): ProcessRecord{f3ba029 0:com.limbu.nexaos/u0a192} is attached to a previous process 5080
+01-01 02:54:59.899 W/ActivityManager(  521): ProcessRecord{f3ba029 0:com.limbu.nexaos/u0a192} is attached to a previous process 5080
+01-01 02:54:59.926 V/ActivityManager(  521): Got obituary of 5080:com.limbu.nexaos
+01-01 02:55:00.012 I/om.limbu.nexaos( 5567): Late-enabling -Xcheck:jni
+01-01 02:55:00.036 I/om.limbu.nexaos( 5567): Using CollectorTypeCC GC.
+01-01 02:55:00.040 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:00.064 W/om.limbu.nexaos( 5567): Unexpected CPU variant for x86: x86_64.
+01-01 02:55:00.064 W/om.limbu.nexaos( 5567): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:55:00.075 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:55:00.092 I/ActivityManager(  521): Start proc 5567:com.limbu.nexaos/u0a192 for top-activity {com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:55:00.105 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:00.105 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:55:00.258 W/ziparchive( 5567): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:00.258 W/ziparchive( 5567): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:00.284 D/nativeloader( 5567): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:55:00.313 V/GraphicsEnvironment( 5567): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:55:00.313 V/GraphicsEnvironment( 5567): com.limbu.nexaos is not listed in per-application setting
+01-01 02:55:00.777 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:00.777 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:00.778 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:00.817 D/CoreBackPreview(  521): Window{87d6516 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@2e5ab4, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:00.847 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{c7372f3 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:01.003 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:01.009 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:01.009 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:01.015 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:55:01.153 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:55:01.163 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:55:01.730 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:01.736 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +1s918ms
+01-01 02:55:01.737 V/WindowManager(  521):     info={id=12 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{3d33091 Task{64f56a5 #12 type=home A=10192:com.limbu.nexaos.home}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=12)/@0xa44a72a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{86bfc1c Task{ecf8e9d #11 type=home A=10192:com.limbu.nexaos.home}}} m=CLOSE f=NONE leash=Surface(name=Task=11)/@0x928b95f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:55:01.937 I/ImeTracker(  521): com.limbu.nexaos:9890653f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:01.937 I/ImeTracker(  521): com.limbu.nexaos:9890653f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:02.028 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{c7372f3 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:02.038 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:02.380 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{c7372f3 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:10.038 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:55:14.736 I/ImeTracker(  521): com.limbu.nexaos:d4c1d71c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:55:14.736 I/ImeTracker(  521): com.limbu.nexaos:d4c1d71c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:14.738 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:16.641 I/ImeTracker(  521): com.limbu.nexaos:1761b22f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:55:16.641 I/ImeTracker(  521): com.limbu.nexaos:1761b22f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:16.646 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:18.209 I/om.limbu.nexaos( 5567): NativeAlloc concurrent copying GC freed 39100(1929KB) AllocSpace objects, 14(1884KB) LOS objects, 49% free, 2593KB/5186KB, paused 25us,7us total 206.030ms
+01-01 02:55:20.702 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 6224
+01-01 02:55:20.704 I/ActivityManager(  521): Killing 5567:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 6224
+01-01 02:55:20.713 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:20.713 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:20.713 W/ActivityTaskManager(  521): Force removing ActivityRecord{18b4c9c u0 com.limbu.nexaos/.HomeActivity t12 f}}: app died, no saved state
+01-01 02:55:20.716 I/ImeTracker(  521): com.limbu.nexaos:79506ad0: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:55:20.716 I/ImeTracker(  521): com.limbu.nexaos:79506ad0: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:20.722 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:55:20.724 I/WindowManager(  521): WIN DEATH: Window{87d6516 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:55:20.724 W/InputManager-JNI(  521): Input channel object '87d6516 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:55:20.748 V/ActivityManager(  521): Got obituary of 5567:com.limbu.nexaos
+01-01 02:55:20.748 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:20.751 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:20.751 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:55:20.754 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:55:20.766 I/ActivityManager(  521): Start proc 6227:com.limbu.nexaos/u0a192 for top-activity {com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:55:20.795 I/om.limbu.nexaos( 6227): Late-enabling -Xcheck:jni
+01-01 02:55:20.807 I/om.limbu.nexaos( 6227): Using CollectorTypeCC GC.
+01-01 02:55:20.808 W/om.limbu.nexaos( 6227): Unexpected CPU variant for x86: x86_64.
+01-01 02:55:20.808 W/om.limbu.nexaos( 6227): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:55:20.851 W/ziparchive( 6227): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:20.851 W/ziparchive( 6227): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:20.863 D/nativeloader( 6227): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:55:20.874 V/GraphicsEnvironment( 6227): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:55:20.874 V/GraphicsEnvironment( 6227): com.limbu.nexaos is not listed in per-application setting
+01-01 02:55:21.034 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:21.037 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:21.046 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:21.054 D/CoreBackPreview(  521): Window{8cef252 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@16b6477, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:21.077 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{87d6516 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:21.102 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:21.106 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:21.106 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:21.106 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:55:21.202 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:55:21.202 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:55:21.537 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:21.541 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +816ms
+01-01 02:55:21.542 V/WindowManager(  521):     info={id=13 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{1426436 Task{147c04b #13 type=home A=10192:com.limbu.nexaos.home}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=13)/@0xe39b73f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{3d33091 Task{64f56a5 #12 type=home A=10192:com.limbu.nexaos.home}}} m=CLOSE f=NONE leash=Surface(name=Task=12)/@0xa44a72a sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:55:21.597 D/CoreBackPreview(  521): Window{79c885b u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c28ef10, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:21.693 I/ImeTracker(  521): com.limbu.nexaos:250441b8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:21.693 I/ImeTracker(  521): com.limbu.nexaos:250441b8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:21.834 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:21.875 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{87d6516 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:22.098 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{87d6516 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:30.748 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:55:31.860 I/om.limbu.nexaos( 6227): NativeAlloc concurrent copying GC freed 32432(1642KB) AllocSpace objects, 14(1884KB) LOS objects, 49% free, 2649KB/5298KB, paused 20us,54us total 147.857ms
+01-01 02:55:32.151 I/NexaPanel( 6227): swipe cancelled by Android after 118.65137 px, begun=false
+01-01 02:55:32.255 D/CoreBackPreview(  521): Window{e2b712b u0 NexaOS panel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3364e94, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:32.877 I/ImeTracker(  521): com.limbu.nexaos:d7d5bf01: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:32.877 I/ImeTracker(  521): com.limbu.nexaos:d7d5bf01: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:32.886 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:37.064 D/CoreBackPreview(  521): Window{e2b712b u0 NexaOS panel}: Setting back callback null
+01-01 02:55:37.065 W/InputManager-JNI(  521): Input channel object 'e2b712b NexaOS panel (client)' was disposed without first being removed with the input manager!
+01-01 02:55:37.145 I/ImeTracker(  521): com.limbu.nexaos:16c7b331: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:37.146 I/ImeTracker(  521): com.limbu.nexaos:16c7b331: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:37.193 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:37.592 I/NexaPanel( 6227): swipe cancelled by Android after 81.828125 px, begun=false
+01-01 02:55:37.619 D/CoreBackPreview(  521): Window{c1574f8 u0 NexaOS panel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f5d13d3, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:39.450 I/ImeTracker(  521): com.limbu.nexaos:74715b21: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:39.451 I/ImeTracker(  521): com.limbu.nexaos:74715b21: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:39.454 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:42.007 D/CoreBackPreview(  521): Window{c1574f8 u0 NexaOS panel}: Setting back callback null
+01-01 02:55:42.008 W/InputManager-JNI(  521): Input channel object 'c1574f8 NexaOS panel (client)' was disposed without first being removed with the input manager!
+01-01 02:55:42.118 I/ImeTracker(  521): com.limbu.nexaos:3b2c06be: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:42.118 I/ImeTracker(  521): com.limbu.nexaos:3b2c06be: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:42.119 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:42.527 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 6431
+01-01 02:55:42.529 I/ActivityManager(  521): Killing 6227:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 6431
+01-01 02:55:42.531 W/InputManager-JNI(  521): Input channel object '79c885b NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:55:42.536 W/ActivityTaskManager(  521): Force removing ActivityRecord{b7e5d1a u0 com.limbu.nexaos/.HomeActivity t13 f}}: app died, no saved state
+01-01 02:55:42.550 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:55:42.552 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:42.552 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:42.554 I/WindowManager(  521): WIN DEATH: Window{8cef252 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:55:42.556 W/InputManager-JNI(  521): Input channel object '8cef252 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:55:42.560 I/ImeTracker(  521): com.limbu.nexaos:56cdd1d5: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:55:42.560 I/ImeTracker(  521): com.limbu.nexaos:56cdd1d5: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:42.574 W/ActivityManager(  521): ProcessRecord{99a24ed 0:com.limbu.nexaos/u0a192} is attached to a previous process 6227
+01-01 02:55:42.577 W/ActivityManager(  521): ProcessRecord{99a24ed 0:com.limbu.nexaos/u0a192} is attached to a previous process 6227
+01-01 02:55:42.579 V/ActivityManager(  521): Got obituary of 6227:com.limbu.nexaos
+01-01 02:55:42.580 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:42.595 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:55:42.605 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:42.606 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:55:42.614 I/ActivityManager(  521): Start proc 6435:com.limbu.nexaos/u0a192 for top-activity {com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:55:42.655 I/om.limbu.nexaos( 6435): Late-enabling -Xcheck:jni
+01-01 02:55:42.675 I/om.limbu.nexaos( 6435): Using CollectorTypeCC GC.
+01-01 02:55:42.675 W/om.limbu.nexaos( 6435): Unexpected CPU variant for x86: x86_64.
+01-01 02:55:42.675 W/om.limbu.nexaos( 6435): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:55:42.731 W/ziparchive( 6435): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:42.731 W/ziparchive( 6435): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:42.749 D/nativeloader( 6435): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:55:42.762 V/GraphicsEnvironment( 6435): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:55:42.762 V/GraphicsEnvironment( 6435): com.limbu.nexaos is not listed in per-application setting
+01-01 02:55:42.869 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:42.870 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:42.890 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:42.920 D/CoreBackPreview(  521): Window{7f23e80 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e42bb44, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:42.925 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{8cef252 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:42.929 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:42.929 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:55:42.929 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:55:42.929 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:55:43.050 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:55:43.051 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:55:43.401 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:55:43.425 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +850ms
+01-01 02:55:43.432 V/WindowManager(  521):     info={id=14 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{16001ba Task{1e8b58e #14 type=home A=10192:com.limbu.nexaos.home}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=14)/@0xa3b1a7b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{1426436 Task{147c04b #13 type=home A=10192:com.limbu.nexaos.home}}} m=CLOSE f=NONE leash=Surface(name=Task=13)/@0xe39b73f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:55:43.462 D/CoreBackPreview(  521): Window{bfc5df3 u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@643986b, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:43.588 I/ImeTracker(  521): com.limbu.nexaos:2a014fbe: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:43.588 I/ImeTracker(  521): com.limbu.nexaos:2a014fbe: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:43.610 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:43.611 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{8cef252 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:43.942 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{8cef252 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:55:52.579 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:55:53.968 D/CoreBackPreview(  521): Window{341cd55 u0 NexaOS panel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e21f4a4, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:54.210 I/NexaPanel( 6435): swipe cancelled by Android after 147.29102 px, begun=true
+01-01 02:55:54.317 I/ImeTracker(  521): com.limbu.nexaos:6b0e92db: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:54.318 I/ImeTracker(  521): com.limbu.nexaos:6b0e92db: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:54.321 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:54.451 W/om.limbu.nexaos( 6435): Cleared Reference was only reachable from finalizer (only reported once)
+01-01 02:55:58.070 I/ImeTracker(  521): com.limbu.nexaos:774b2f77: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:55:58.070 I/ImeTracker(  521): com.limbu.nexaos:774b2f77: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:58.074 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:55:58.098 D/CoreBackPreview(  521): Window{341cd55 u0 NexaOS panel}: Setting back callback null
+01-01 02:55:58.101 W/InputManager-JNI(  521): Input channel object '341cd55 NexaOS panel (client)' was disposed without first being removed with the input manager!
+01-01 02:55:58.107 I/ImeTracker( 6435): com.limbu.nexaos:20a66b1e: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+01-01 02:55:58.108 I/ImeTracker( 6435): com.limbu.nexaos:20a66b1e: onFailed at PHASE_CLIENT_VIEW_SERVED
+01-01 02:55:58.565 D/CoreBackPreview(  521): Window{a5c73b3 u0 NexaOS panel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@10dae7a, mPriority=0, mIsAnimationCallback=false}
+01-01 02:55:58.693 I/NexaPanel( 6435): swipe cancelled by Android after 130.92578 px, begun=true
+01-01 02:55:58.768 I/ImeTracker(  521): com.limbu.nexaos:797619db: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:55:58.768 I/ImeTracker(  521): com.limbu.nexaos:797619db: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:55:58.771 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:04.062 I/ImeTracker(  521): com.limbu.nexaos:5a1955f8: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SAME_WINDOW_FOCUSED_WITHOUT_EDITOR
+01-01 02:56:04.062 I/ImeTracker(  521): com.limbu.nexaos:5a1955f8: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:04.063 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:04.099 W/InputManager-JNI(  521): Input channel object 'a5c73b3 NexaOS panel (client)' was disposed without first being removed with the input manager!
+01-01 02:56:04.102 I/WindowManager(  521): setOnBackInvokedCallback(): No window state for package:com.limbu.nexaos
+01-01 02:56:04.106 I/ImeTracker( 6435): com.limbu.nexaos:fbc6a9a4: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+01-01 02:56:04.106 I/ImeTracker( 6435): com.limbu.nexaos:fbc6a9a4: onFailed at PHASE_CLIENT_VIEW_SERVED
+01-01 02:56:04.126 I/ImeTracker(  521): com.limbu.nexaos:25032196: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:56:04.126 I/ImeTracker(  521): com.limbu.nexaos:25032196: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:04.127 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:04.594 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 6603
+01-01 02:56:04.595 I/ActivityManager(  521): Killing 6435:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 6603
+01-01 02:56:04.597 W/InputManager-JNI(  521): Input channel object 'bfc5df3 NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:56:04.598 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:04.598 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:04.598 W/ActivityTaskManager(  521): Force removing ActivityRecord{38ea189 u0 com.limbu.nexaos/.HomeActivity t14 f}}: app died, no saved state
+01-01 02:56:04.605 I/ImeTracker(  521): com.limbu.nexaos:b1bff0b6: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:56:04.605 I/ImeTracker(  521): com.limbu.nexaos:b1bff0b6: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:04.609 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:56:04.613 I/WindowManager(  521): WIN DEATH: Window{7f23e80 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:56:04.613 W/InputManager-JNI(  521): Input channel object '7f23e80 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:56:04.636 V/ActivityManager(  521): Got obituary of 6435:com.limbu.nexaos
+01-01 02:56:04.644 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:04.645 E/NotificationListeners(  521): notification listener ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} could not be unbound
+01-01 02:56:04.645 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:56:04.649 I/ActivityManager(  521): Start proc 6606:com.limbu.nexaos/u0a192 for top-activity {com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:56:04.654 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:56:04.682 I/om.limbu.nexaos( 6606): Late-enabling -Xcheck:jni
+01-01 02:56:04.691 I/om.limbu.nexaos( 6606): Using CollectorTypeCC GC.
+01-01 02:56:04.692 W/om.limbu.nexaos( 6606): Unexpected CPU variant for x86: x86_64.
+01-01 02:56:04.692 W/om.limbu.nexaos( 6606): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:56:04.731 W/ziparchive( 6606): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:56:04.732 W/ziparchive( 6606): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:56:04.740 D/nativeloader( 6606): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:56:04.749 V/GraphicsEnvironment( 6606): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:56:04.749 V/GraphicsEnvironment( 6606): com.limbu.nexaos is not listed in per-application setting
+01-01 02:56:04.844 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:56:04.845 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:56:04.871 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:56:04.872 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:56:04.872 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:04.872 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:56:04.888 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:04.888 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:04.903 D/CoreBackPreview(  521): Window{d07ee25 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@17aaf9b, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:04.917 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{7f23e80 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:56:04.976 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:56:04.976 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:56:05.271 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:56:05.272 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +664ms
+01-01 02:56:05.273 V/WindowManager(  521):     info={id=15 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{3215d6 Task{7a93763 #15 type=home A=10192:com.limbu.nexaos.home}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=15)/@0xf90177b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{16001ba Task{1e8b58e #14 type=home A=10192:com.limbu.nexaos.home}}} m=CLOSE f=NONE leash=Surface(name=Task=14)/@0xa3b1a7b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:56:05.528 D/CoreBackPreview(  521): Window{6f5c744 u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4eac7e5, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:05.818 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{7f23e80 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:56:07.073 I/ImeTracker(  521): com.limbu.nexaos:567c3f7d: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:56:07.073 I/ImeTracker(  521): com.limbu.nexaos:567c3f7d: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:07.094 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:14.641 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:56:15.769 D/CoreBackPreview(  521): Window{e3accda u0 NexaOS panel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@d60113d, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:16.007 I/NexaPanel( 6606): swipe cancelled by Android after 155.47461 px, begun=true
+01-01 02:56:16.015 I/ImeTracker(  521): com.limbu.nexaos:73038145: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:56:16.015 I/ImeTracker(  521): com.limbu.nexaos:73038145: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:16.037 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:16.229 W/om.limbu.nexaos( 6606): Cleared Reference was only reachable from finalizer (only reported once)
+01-01 02:56:19.478 D/CoreBackPreview(  521): Window{e3accda u0 NexaOS panel}: Setting back callback null
+01-01 02:56:19.480 W/InputManager-JNI(  521): Input channel object 'e3accda NexaOS panel (client)' was disposed without first being removed with the input manager!
+01-01 02:56:19.520 I/ImeTracker(  521): com.limbu.nexaos:f3c36423: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:56:19.521 I/ImeTracker(  521): com.limbu.nexaos:f3c36423: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:19.546 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:20.058 I/NexaPanel( 6606): swipe cancelled by Android after 81.828125 px, begun=false
+01-01 02:56:20.097 D/CoreBackPreview(  521): Window{438b96a u0 NexaOS panel}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8730bc2, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:21.683 I/ImeTracker(  521): com.limbu.nexaos:73f984d1: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:56:21.683 I/ImeTracker(  521): com.limbu.nexaos:73f984d1: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:21.771 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:24.115 D/CoreBackPreview(  521): Window{438b96a u0 NexaOS panel}: Setting back callback null
+01-01 02:56:24.115 W/InputManager-JNI(  521): Input channel object '438b96a NexaOS panel (client)' was disposed without first being removed with the input manager!
+01-01 02:56:24.146 I/ImeTracker(  521): com.limbu.nexaos:34e9307a: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:56:24.146 I/ImeTracker(  521): com.limbu.nexaos:34e9307a: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:24.153 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:24.651 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:56:24.653 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:56:29.308 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:56:29.310 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:56:30.428 I/ImeTracker( 6606): com.limbu.nexaos:2feca2cd: onRequestShow at ORIGIN_CLIENT_SHOW_SOFT_INPUT reason SHOW_SOFT_INPUT
+01-01 02:56:30.467 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x80001(Normal) imeOptions=0x10000002 privateImeOptions=null actionName=GO actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.limbu.nexaos fieldId=-1 fieldName=null extras=null}, false)
+01-01 02:56:30.473 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInputView():1995 onStartInputView(EditorInfo{inputType=0x80001(Normal) imeOptions=0x10000002 privateImeOptions=null actionName=GO actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.limbu.nexaos fieldId=-1 fieldName=null extras=null}, false)
+01-01 02:56:30.489 D/ContentCapturePerUserService(  521): Notified activity assist data for activity: Token{b7eef60 ActivityRecord{9a22b1d u0 com.limbu.nexaos/.HomeActivity t15}} without a session Id
+01-01 02:56:30.748 I/AndroidIME( 1518): AbstractIme.onActivate():86 LatinIme.onActivate() : EditorInfo = inputType=0x80001(Normal) imeOptions=0x10000002 privateImeOptions=null actionName=GO actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x0 hintText=non-empty label=null packageName=com.limbu.nexaos fieldId=-1 fieldName=null extras=null, IncognitoMode = false, DeviceLocked = false
+01-01 02:56:30.970 D/CoreBackPreview(  521): Window{d07ee25 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@25e4df4, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:32.316 I/ImeTracker( 6606): com.limbu.nexaos:2feca2cd: onShown
+01-01 02:56:34.434 I/ImeTracker(  521): com.limbu.nexaos:3f18f413: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_SOFT_INPUT_BY_BACK_KEY
+01-01 02:56:34.486 D/CoreBackPreview(  521): Window{d07ee25 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@a07d81c, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:34.659 I/ImeTracker( 6606): com.limbu.nexaos:1d4c2716: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT_BY_INSETS_API
+01-01 02:56:34.659 I/ImeTracker(  521): com.limbu.nexaos:1d4c2716: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:34.666 I/ImeTracker( 6606): com.limbu.nexaos:3f18f413: onHidden
+01-01 02:56:35.476 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:56:35.477 I/ImeTracker( 6606): com.limbu.nexaos:df19a874: onRequestHide at ORIGIN_CLIENT_HIDE_SOFT_INPUT reason HIDE_SOFT_INPUT
+01-01 02:56:35.478 I/ImeTracker(  521): com.limbu.nexaos:df19a874: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:35.478 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:56:35.495 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x80001(Normal) imeOptions=0x10000002 privateImeOptions=null actionName=GO actionLabel=null actionId=0 initialSelStart=0 initialSelEnd=0 initialCapsMode=0x3000 hintText=non-empty label=null packageName=com.limbu.nexaos fieldId=-1 fieldName=null extras=null}, true)
+01-01 02:56:39.100 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:56:39.101 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:56:40.133 V/SplashScreenExceptionList(  521): SplashScreen checking exception for package com.limbu.nexaos (target sdk:34) -> false
+01-01 02:56:40.143 I/ActivityTaskManager(  521): START u0 {flg=0x10000000 cmp=com.limbu.nexaos/.CustomiseActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+01-01 02:56:40.175 D/CoreBackPreview(  521): Window{2997c68 u0 Splash Screen com.limbu.nexaos}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@3ad7d67, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:40.318 V/WindowManager(  521):     info={id=20 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{41075b2 Task{b3a3105 #16 type=standard A=10192:com.limbu.nexaos}}} m=OPEN f=NONE leash=Surface(name=Task=16)/@0x1bdf714 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{99daf53 Task{2c69dde #8 type=home}}} m=TO_BACK f=NONE leash=Surface(name=Task=8)/@0x9a42763 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:56:40.712 D/CoreBackPreview(  521): Window{1a2b25f u0 com.limbu.nexaos/com.limbu.nexaos.CustomiseActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@26d090a, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:41.170 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.CustomiseActivity for user 0: +1s49ms
+01-01 02:56:41.226 I/ImeTracker(  521): com.limbu.nexaos:7c10596c: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:56:41.226 I/ImeTracker(  521): com.limbu.nexaos:7c10596c: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:41.344 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:42.053 I/om.limbu.nexaos( 6606): Background concurrent copying GC freed 1810(107KB) AllocSpace objects, 6(2208KB) LOS objects, 49% free, 3862KB/7724KB, paused 44us,6us total 277.054ms
+01-01 02:56:42.065 D/CoreBackPreview(  521): Window{2997c68 u0 Splash Screen com.limbu.nexaos EXITING}: Setting back callback null
+01-01 02:56:42.065 W/InputManager-JNI(  521): Input channel object '2997c68 Splash Screen com.limbu.nexaos (client)' was disposed without first being removed with the input manager!
+01-01 02:56:42.744 E/FrameTracker( 6606): force finish cuj, time out: J<IME_INSETS_ANIMATION::0@0@com.limbu.nexaos>
+01-01 02:56:44.941 E/FrameTracker( 6606): force finish cuj, time out: J<IME_INSETS_ANIMATION::1@0@com.limbu.nexaos>
+01-01 02:56:57.987 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 6939
+01-01 02:56:57.988 I/ActivityManager(  521): Killing 6606:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 6939
+01-01 02:56:57.989 W/ActivityTaskManager(  521): Force removing ActivityRecord{809947c u0 com.limbu.nexaos/.CustomiseActivity t16 f}}: app died, no saved state
+01-01 02:56:57.992 W/ActivityTaskManager(  521): Force removing ActivityRecord{9a22b1d u0 com.limbu.nexaos/.HomeActivity t15 f}}: app died, no saved state
+01-01 02:56:57.992 W/UsageStatsService(  521): Unexpected activity event reported! (com.limbu.nexaos/com.limbu.nexaos.HomeActivity event : 23 instanceId : 192868192)
+01-01 02:56:57.993 W/InputManager-JNI(  521): Input channel object '6f5c744 NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:56:57.995 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:57.995 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:57.996 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:57.996 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:57.997 V/NotificationListeners(  521): notification listener not rebinding in user 0 as a previous rebind attempt was made: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:57.998 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:56:58.005 V/ActivityManager(  521): Got obituary of 6606:com.limbu.nexaos
+01-01 02:56:58.006 I/WindowManager(  521): WIN DEATH: Window{d07ee25 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:56:58.007 W/InputManager-JNI(  521): Input channel object 'd07ee25 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:56:58.007 I/ImeTracker(  521): com.limbu.nexaos:d07c7554: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:56:58.007 I/ImeTracker(  521): com.limbu.nexaos:d07c7554: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:58.008 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:58.008 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:58.009 I/WindowManager(  521): WIN DEATH: Window{1a2b25f u0 com.limbu.nexaos/com.limbu.nexaos.CustomiseActivity}
+01-01 02:56:58.009 W/InputManager-JNI(  521): Input channel object '1a2b25f com.limbu.nexaos/com.limbu.nexaos.CustomiseActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:56:58.017 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:58.017 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:56:58.030 I/ActivityManager(  521): Start proc 6943:com.limbu.nexaos/u0a192 for service {com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:58.058 I/om.limbu.nexaos( 6943): Late-enabling -Xcheck:jni
+01-01 02:56:58.078 I/om.limbu.nexaos( 6943): Using CollectorTypeCC GC.
+01-01 02:56:58.078 W/om.limbu.nexaos( 6943): Unexpected CPU variant for x86: x86_64.
+01-01 02:56:58.078 W/om.limbu.nexaos( 6943): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:56:58.116 W/ziparchive( 6943): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:56:58.116 W/ziparchive( 6943): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:56:58.130 D/nativeloader( 6943): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:56:58.136 V/GraphicsEnvironment( 6943): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:56:58.136 V/GraphicsEnvironment( 6943): com.limbu.nexaos is not listed in per-application setting
+01-01 02:56:58.169 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:58.233 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:56:58.233 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:56:58.233 V/NotificationListeners(  521): disabling notification listener for user 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:58.259 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:56:58.259 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:56:58.259 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:58.259 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:56:58.302 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:56:58.303 D/CoreBackPreview(  521): Window{7c96e0d u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4dbd040, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:58.483 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:56:58.564 D/CoreBackPreview(  521): Window{b858922 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@c480a59, mPriority=0, mIsAnimationCallback=false}
+01-01 02:56:58.584 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{1a2b25f u0 com.limbu.nexaos/com.limbu.nexaos.CustomiseActivity EXITING}
+01-01 02:56:58.850 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:56:58.851 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +428ms
+01-01 02:56:58.852 V/WindowManager(  521):     info={id=21 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{99daf53 Task{2c69dde #8 type=home}}} m=TO_FRONT f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0x9a42763 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{41075b2 Task{b3a3105 #16 type=standard A=10192:com.limbu.nexaos}}} m=CLOSE f=NONE leash=Surface(name=Task=16)/@0x1bdf714 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:56:58.985 I/ImeTracker(  521): com.limbu.nexaos:259deddf: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:56:58.986 I/ImeTracker(  521): com.limbu.nexaos:259deddf: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:56:59.009 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{1a2b25f u0 com.limbu.nexaos/com.limbu.nexaos.CustomiseActivity EXITING}
+01-01 02:56:59.039 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:56:59.369 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{1a2b25f u0 com.limbu.nexaos/com.limbu.nexaos.CustomiseActivity EXITING}
+01-01 02:57:05.366 D/CoreBackPreview(  521): Window{7c96e0d u0 NexaOS strip}: Setting back callback null
+01-01 02:57:05.367 W/InputManager-JNI(  521): Input channel object '7c96e0d NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:57:06.078 I/ActivityTaskManager(  521): START u0 {flg=0x10050000 cmp=com.limbu.nexaos/.LockActivity} with LAUNCH_SINGLE_INSTANCE from uid 10192 (BAL_ALLOW_ALLOWLISTED_COMPONENT) result code=0
+01-01 02:57:06.107 D/CoreBackPreview(  521): Window{4ffb0d8 u0 com.limbu.nexaos/com.limbu.nexaos.LockActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f22d097, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:06.391 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:06.398 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.LockActivity for user 0: +322ms
+01-01 02:57:07.996 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:57:08.600 V/WindowManager(  521):     info={id=24 t=KEYGUARD_OCCLUDE f=0x40 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{92b0284 Task{3669c0 #18 type=standard A=10192:com.limbu.nexaos.lock:737249832}}} m=TO_FRONT f=NONE p=WCT{RemoteToken{cf8ff05 DefaultTaskDisplayArea@31208651}} leash=Surface(name=Task=18)/@0x49d3749 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{cf8ff05 DefaultTaskDisplayArea@31208651}} m=TO_FRONT f=NONE leash=Surface(name=DefaultTaskDisplayArea)/@0xded2b2e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:57:08.656 I/ImeTracker(  521): com.limbu.nexaos:88d9a1ef: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:57:08.656 I/ImeTracker(  521): com.limbu.nexaos:88d9a1ef: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:08.659 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:57:08.754 W/om.limbu.nexaos( 6943): Cleared Reference was only reachable from finalizer (only reported once)
+01-01 02:57:08.757 I/om.limbu.nexaos( 6943): NativeAlloc concurrent copying GC freed 29059(1409KB) AllocSpace objects, 15(1904KB) LOS objects, 49% free, 2604KB/5208KB, paused 30us,7us total 132.996ms
+01-01 02:57:16.548 I/NexaLock( 6943): asking Android to unlock
+01-01 02:57:16.549 I/ActivityTaskManager(  521): Activity requesting to dismiss Keyguard: ActivityRecord{c29f43 u0 com.limbu.nexaos/.LockActivity t18}
+01-01 02:57:19.907 I/NexaLock( 6943): unlocked
+01-01 02:57:19.989 W/ActivityTaskManager(  521): Duplicate finish request for r=ActivityRecord{c29f43 u0 com.limbu.nexaos/.LockActivity t18 f}}
+01-01 02:57:20.387 V/WindowManager(  521):     info={id=25 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{99daf53 Task{2c69dde #8 type=home}}} m=TO_FRONT f=NONE leash=Surface(name=Task=8)/@0x9a42763 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{92b0284 Task{3669c0 #18 type=standard A=10192:com.limbu.nexaos.lock:737249832}}} m=CLOSE f=NONE leash=Surface(name=Task=18)/@0x49d3749 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{ed59568 token=android.os.Binder@f0a108b})/@0xec63c5d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:57:20.486 D/CoreBackPreview(  521): Window{6ea21a0 u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@46eb1b, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:20.801 I/ImeTracker(  521): com.limbu.nexaos:518f4c0f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:57:20.801 I/ImeTracker(  521): com.limbu.nexaos:518f4c0f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:20.832 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:57:21.061 D/CoreBackPreview(  521): Window{4ffb0d8 u0 com.limbu.nexaos/com.limbu.nexaos.LockActivity}: Setting back callback null
+01-01 02:57:21.062 W/InputManager-JNI(  521): Input channel object '4ffb0d8 com.limbu.nexaos/com.limbu.nexaos.LockActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:57:23.414 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 7101
+01-01 02:57:23.416 I/ActivityManager(  521): Killing 6943:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 7101
+01-01 02:57:23.417 W/ActivityTaskManager(  521): Force removing ActivityRecord{cd1dad4 u0 com.limbu.nexaos/.HomeActivity t17 f}}: app died, no saved state
+01-01 02:57:23.418 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:23.418 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:23.422 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:57:23.443 I/ImeTracker(  521): com.limbu.nexaos:3d643f11: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:57:23.443 I/ImeTracker(  521): com.limbu.nexaos:3d643f11: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:23.445 I/WindowManager(  521): WIN DEATH: Window{b858922 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:57:23.445 W/InputManager-JNI(  521): Input channel object 'b858922 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:57:23.446 I/WindowManager(  521): WIN DEATH: Window{6ea21a0 u0 NexaOS strip}
+01-01 02:57:23.446 W/InputManager-JNI(  521): Input channel object '6ea21a0 NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:57:23.448 V/ActivityManager(  521): Got obituary of 6943:com.limbu.nexaos
+01-01 02:57:23.448 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:57:23.451 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:23.459 I/ActivityManager(  521): Start proc 7104:com.limbu.nexaos/u0a192 for top-activity {com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:57:23.464 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:23.464 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:57:23.504 I/om.limbu.nexaos( 7104): Late-enabling -Xcheck:jni
+01-01 02:57:23.526 I/om.limbu.nexaos( 7104): Using CollectorTypeCC GC.
+01-01 02:57:23.527 W/om.limbu.nexaos( 7104): Unexpected CPU variant for x86: x86_64.
+01-01 02:57:23.527 W/om.limbu.nexaos( 7104): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:57:23.589 W/ziparchive( 7104): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:23.590 W/ziparchive( 7104): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:23.600 D/nativeloader( 7104): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:57:23.605 V/GraphicsEnvironment( 7104): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:57:23.605 V/GraphicsEnvironment( 7104): com.limbu.nexaos is not listed in per-application setting
+01-01 02:57:23.681 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:57:23.681 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:57:23.699 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:57:23.699 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:57:23.699 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:23.699 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:57:23.702 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:23.718 D/CoreBackPreview(  521): Window{ec35213 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e234e26, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:23.729 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{b858922 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:57:23.754 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:57:23.754 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:57:24.067 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:24.069 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +637ms
+01-01 02:57:24.069 V/WindowManager(  521):     info={id=26 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{d84f19d Task{4a70892 #19 type=home A=10192:com.limbu.nexaos.home}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=19)/@0x66eb061 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{c2b1874 Task{5ba5f72 #17 type=home A=10192:com.limbu.nexaos.home}}} m=CLOSE f=NONE leash=Surface(name=Task=17)/@0x62547c8 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:57:24.223 D/CoreBackPreview(  521): Window{815a1e3 u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@141b755, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:24.605 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{b858922 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:57:25.238 I/ImeTracker(  521): com.limbu.nexaos:2ab07eb6: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:57:25.238 I/ImeTracker(  521): com.limbu.nexaos:2ab07eb6: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:25.240 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:57:30.644 W/InputManager-JNI(  521): Input channel object '815a1e3 NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:57:30.652 I/WindowManager(  521): setOnBackInvokedCallback(): No window state for package:com.limbu.nexaos
+01-01 02:57:31.352 I/ActivityTaskManager(  521): START u0 {flg=0x10050000 cmp=com.limbu.nexaos/.LockActivity} with LAUNCH_SINGLE_INSTANCE from uid 10192 (BAL_ALLOW_ALLOWLISTED_COMPONENT) result code=0
+01-01 02:57:31.385 D/CoreBackPreview(  521): Window{bdcdd06 u0 com.limbu.nexaos/com.limbu.nexaos.LockActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@86ad51d, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:31.673 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:31.674 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.LockActivity for user 0: +326ms
+01-01 02:57:33.451 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:57:33.948 V/WindowManager(  521):     info={id=29 t=KEYGUARD_OCCLUDE f=0x40 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{3d9c392 Task{dd0362e #20 type=standard A=10192:com.limbu.nexaos.lock:737249832}}} m=TO_FRONT f=NONE p=WCT{RemoteToken{cf8ff05 DefaultTaskDisplayArea@31208651}} leash=Surface(name=Task=20)/@0x18e0a9f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{cf8ff05 DefaultTaskDisplayArea@31208651}} m=TO_FRONT f=NONE leash=Surface(name=DefaultTaskDisplayArea)/@0xded2b2e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:57:34.034 I/ImeTracker(  521): com.limbu.nexaos:53926d14: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:57:34.034 I/ImeTracker(  521): com.limbu.nexaos:53926d14: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:34.044 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:57:37.572 W/om.limbu.nexaos( 7104): Cleared Reference was only reachable from finalizer (only reported once)
+01-01 02:57:42.221 I/NexaLock( 7104): asking Android to unlock
+01-01 02:57:42.223 I/ActivityTaskManager(  521): Activity requesting to dismiss Keyguard: ActivityRecord{c9740a9 u0 com.limbu.nexaos/.LockActivity t20}
+01-01 02:57:45.405 I/NexaLock( 7104): unlocked
+01-01 02:57:45.412 W/ActivityTaskManager(  521): Duplicate finish request for r=ActivityRecord{c9740a9 u0 com.limbu.nexaos/.LockActivity t20 f}}
+01-01 02:57:45.806 V/WindowManager(  521):     info={id=30 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{99daf53 Task{2c69dde #8 type=home}}} m=TO_FRONT f=NONE leash=Surface(name=Task=8)/@0x9a42763 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{3d9c392 Task{dd0362e #20 type=standard A=10192:com.limbu.nexaos.lock:737249832}}} m=CLOSE f=NONE leash=Surface(name=Task=20)/@0x18e0a9f sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{null m=TO_BACK f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{ed59568 token=android.os.Binder@f0a108b})/@0xec63c5d sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:57:45.829 D/CoreBackPreview(  521): Window{53b34ba u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@36b0761, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:46.400 I/ImeTracker(  521): com.limbu.nexaos:8cb45aa4: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:57:46.405 I/ImeTracker(  521): com.limbu.nexaos:8cb45aa4: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:46.468 D/CoreBackPreview(  521): Window{bdcdd06 u0 com.limbu.nexaos/com.limbu.nexaos.LockActivity}: Setting back callback null
+01-01 02:57:46.482 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:57:46.494 W/InputManager-JNI(  521): Input channel object 'bdcdd06 com.limbu.nexaos/com.limbu.nexaos.LockActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:57:48.766 I/ActivityManager(  521): Force stopping com.limbu.nexaos appid=10192 user=0: from pid 7287
+01-01 02:57:48.769 I/ActivityManager(  521): Killing 7104:com.limbu.nexaos/u0a192 (adj 0): stop com.limbu.nexaos due to from pid 7287
+01-01 02:57:48.770 W/ActivityTaskManager(  521): Force removing ActivityRecord{4be0e1d u0 com.limbu.nexaos/.HomeActivity t19 f}}: app died, no saved state
+01-01 02:57:48.772 V/NotificationListeners(  521): 0 notification listener connection lost: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:48.772 W/NotificationListeners(  521): 0 notification listener binding died: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:48.775 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=0
+01-01 02:57:48.782 D/CarrierSvcBindHelper( 1051): onHandleForceStop: [com.limbu.nexaos]
+01-01 02:57:48.784 W/InputManager-JNI(  521): Input channel object '53b34ba NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:57:48.785 W/ActivityManager(  521): ProcessRecord{ff8108c 0:com.limbu.nexaos/u0a192} is attached to a previous process 7104
+01-01 02:57:48.787 W/ActivityManager(  521): ProcessRecord{ff8108c 0:com.limbu.nexaos/u0a192} is attached to a previous process 7104
+01-01 02:57:48.796 V/ActivityManager(  521): Got obituary of 7104:com.limbu.nexaos
+01-01 02:57:48.798 I/WindowManager(  521): WIN DEATH: Window{ec35213 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:57:48.798 W/InputManager-JNI(  521): Input channel object 'ec35213 com.limbu.nexaos/com.limbu.nexaos.HomeActivity (client)' was disposed without first being removed with the input manager!
+01-01 02:57:48.798 I/ImeTracker(  521): com.limbu.nexaos:731bba9f: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_REMOVE_CLIENT
+01-01 02:57:48.798 D/NotificationListeners(  521): Removing active service ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:48.799 I/ImeTracker(  521): com.limbu.nexaos:731bba9f: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:48.855 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:48.855 V/NotificationListeners(  521): binding: Intent { act=android.service.notification.NotificationListenerService cmp=com.limbu.nexaos/.NexaListener (has extras) }
+01-01 02:57:48.863 I/ActivityManager(  521): Start proc 7294:com.limbu.nexaos/u0a192 for top-activity {com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:57:48.895 I/om.limbu.nexaos( 7294): Late-enabling -Xcheck:jni
+01-01 02:57:48.909 I/om.limbu.nexaos( 7294): Using CollectorTypeCC GC.
+01-01 02:57:48.910 W/om.limbu.nexaos( 7294): Unexpected CPU variant for x86: x86_64.
+01-01 02:57:48.910 W/om.limbu.nexaos( 7294): Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, tremont, kabylake, default
+01-01 02:57:48.949 W/ziparchive( 7294): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:48.949 W/ziparchive( 7294): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:48.970 D/nativeloader( 7294): Configuring clns-6 for other apk /data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.limbu.nexaos
+01-01 02:57:48.982 V/GraphicsEnvironment( 7294): ANGLE GameManagerService for com.limbu.nexaos: false
+01-01 02:57:48.982 V/GraphicsEnvironment( 7294): com.limbu.nexaos is not listed in per-application setting
+01-01 02:57:49.076 I/ConditionProviders(  521): Disallowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:57:49.076 I/NotificationListeners(  521): Disallowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:57:49.099 V/NotificationListeners(  521): 0 notification listener service connected: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:49.107 I/ConditionProviders(  521):  Allowing condition provider com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:57:49.114 I/NotificationListeners(  521):  Allowing notification listener com.limbu.nexaos/com.limbu.nexaos.NexaListener (userSet: true)
+01-01 02:57:49.114 V/NotificationListeners(  521): enabling notification listener for 0: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener}
+01-01 02:57:49.114 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:57:49.125 D/CoreBackPreview(  521): Window{e62adf2 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@4d69bf0, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:49.133 W/WindowManager(  521): Failed to deliver inset control state change to w=Window{ec35213 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:57:49.216 D/WindowManagerShell(  837): onActivityRestartAttempt: ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.HomeActivity}
+01-01 02:57:49.217 I/ActivityTaskManager(  521): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10000100 cmp=com.limbu.nexaos/.HomeActivity (has extras)} with LAUNCH_SINGLE_TASK from uid 0 (BAL_ALLOW_ALLOWLISTED_UID) result code=3
+01-01 02:57:49.462 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:49.463 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.HomeActivity for user 0: +689ms
+01-01 02:57:49.465 V/WindowManager(  521):     info={id=31 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{2fcb176 Task{57cea04 #21 type=home A=10192:com.limbu.nexaos.home}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=21)/@0x4cf289b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{d84f19d Task{4a70892 #19 type=home A=10192:com.limbu.nexaos.home}}} m=CLOSE f=NONE leash=Surface(name=Task=19)/@0x66eb061 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:57:49.575 D/CoreBackPreview(  521): Window{8eddbe4 u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@b24794e, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:49.976 W/WindowManager(  521): Exception thrown during dispatchAppVisibility Window{ec35213 u0 com.limbu.nexaos/com.limbu.nexaos.HomeActivity EXITING}
+01-01 02:57:50.686 I/ImeTracker(  521): com.limbu.nexaos:7baad8a2: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:57:50.686 I/ImeTracker(  521): com.limbu.nexaos:7baad8a2: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:50.688 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:57:56.082 D/CoreBackPreview(  521): Window{8eddbe4 u0 NexaOS strip}: Setting back callback null
+01-01 02:57:56.083 W/InputManager-JNI(  521): Input channel object '8eddbe4 NexaOS strip (client)' was disposed without first being removed with the input manager!
+01-01 02:57:56.774 I/ActivityTaskManager(  521): START u0 {flg=0x10050000 cmp=com.limbu.nexaos/.LockActivity} with LAUNCH_SINGLE_INSTANCE from uid 10192 (BAL_ALLOW_ALLOWLISTED_COMPONENT) result code=0
+01-01 02:57:56.806 D/CoreBackPreview(  521): Window{eb7edc2 u0 com.limbu.nexaos/com.limbu.nexaos.LockActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@963ba09, mPriority=0, mIsAnimationCallback=false}
+01-01 02:57:57.114 W/ziparchive(  521): Unable to open '/data/app/~~VLs06bGWXNn6bJcQfZDskg==/com.limbu.nexaos-5sY1tHZTmzIlO5-j3bGE5g==/base.dm': No such file or directory
+01-01 02:57:57.115 I/ActivityTaskManager(  521): Displayed com.limbu.nexaos/.LockActivity for user 0: +345ms
+01-01 02:57:58.782 V/NotificationListeners(  521): Not registering ComponentInfo{com.limbu.nexaos/com.limbu.nexaos.NexaListener} is already bound
+01-01 02:57:59.432 V/WindowManager(  521):     info={id=34 t=KEYGUARD_OCCLUDE f=0x40 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{e1b240e Task{b0b5b6a #22 type=standard A=10192:com.limbu.nexaos.lock:737249832}}} m=TO_FRONT f=NONE p=WCT{RemoteToken{cf8ff05 DefaultTaskDisplayArea@31208651}} leash=Surface(name=Task=22)/@0xe269e2b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{cf8ff05 DefaultTaskDisplayArea@31208651}} m=TO_FRONT f=NONE leash=Surface(name=DefaultTaskDisplayArea)/@0xded2b2e sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:57:59.462 I/ImeTracker(  521): com.limbu.nexaos:18851353: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:57:59.462 I/ImeTracker(  521): com.limbu.nexaos:18851353: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:57:59.463 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:58:00.023 W/om.limbu.nexaos( 7294): Cleared Reference was only reachable from finalizer (only reported once)
+01-01 02:58:07.833 I/NexaLock( 7294): asking Android to unlock
+01-01 02:58:07.834 I/ActivityTaskManager(  521): Activity requesting to dismiss Keyguard: ActivityRecord{770555 u0 com.limbu.nexaos/.LockActivity t22}
+01-01 02:58:11.179 I/ImeTracker(  521): com.limbu.nexaos:3a862519: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:58:11.179 I/ImeTracker(  521): com.limbu.nexaos:3a862519: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:58:11.200 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:58:11.257 I/NexaLock( 7294): unlocked
+01-01 02:58:11.265 W/ActivityTaskManager(  521): Duplicate finish request for r=ActivityRecord{770555 u0 com.limbu.nexaos/.LockActivity t22 f}}
+01-01 02:58:11.520 V/WindowManager(  521):     info={id=35 t=CLOSE f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{99daf53 Task{2c69dde #8 type=home}}} m=TO_FRONT f=NONE leash=Surface(name=Task=8)/@0x9a42763 sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0},{WCT{RemoteToken{e1b240e Task{b0b5b6a #22 type=standard A=10192:com.limbu.nexaos.lock:737249832}}} m=CLOSE f=NONE leash=Surface(name=Task=22)/@0xe269e2b sb=Rect(0, 0 - 1080, 2400) eb=Rect(0, 0 - 1080, 2400) d=0}]}
+01-01 02:58:11.557 D/CoreBackPreview(  521): Window{2e97dc7 u0 NexaOS strip}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@8a33992, mPriority=0, mIsAnimationCallback=false}
+01-01 02:58:11.689 I/ImeTracker(  521): com.limbu.nexaos:1d1971ef: onRequestHide at ORIGIN_SERVER_HIDE_INPUT reason HIDE_UNSPECIFIED_WINDOW
+01-01 02:58:11.689 I/ImeTracker(  521): com.limbu.nexaos:1d1971ef: onCancelled at PHASE_SERVER_SHOULD_HIDE
+01-01 02:58:11.747 I/GoogleInputMethodService( 1518): GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x0 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=com.limbu.nexaos fieldId=0 fieldName=null extras=null}, false)
+01-01 02:58:12.108 D/CoreBackPreview(  521): Window{eb7edc2 u0 com.limbu.nexaos/com.limbu.nexaos.LockActivity}: Setting back callback null
+01-01 02:58:12.110 W/InputManager-JNI(  521): Input channel object 'eb7edc2 com.limbu.nexaos/com.limbu.nexaos.LockActivity (client)' was disposed without first being removed with the input manager!
