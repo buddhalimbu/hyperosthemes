@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">NexaOS</string>
+    <string name="home_name">NexaOS Home</string>
+    <string name="a11y_description">Lets NexaOS draw Top Island, the notification panel and the Control Centre in front of other apps, and use the Lock, Screenshot and Power buttons in the Control Centre. It does not read your screen. It only notes which app is open, so the island can hide in the apps you choose.</string>
+</resources>

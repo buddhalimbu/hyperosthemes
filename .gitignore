@@ -1,0 +1,10 @@
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
+
+# private: Top Island and signing keys never go in this public repository
+/island/
+*.keystore
+*.jks
