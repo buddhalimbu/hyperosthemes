@@ -55,6 +55,7 @@ class CustomiseActivity : Activity() {
 
     override fun onResume() { super.onResume(); checks.forEach { it() } }
 
+    private fun bar(): Int { val i = resources.getIdentifier("status_bar_height", "dimen", "android"); return if (i != 0) resources.getDimensionPixelSize(i) else dp(32) }
     private fun rebuild() { build(scroll.scrollY) }
 
     @Suppress("DEPRECATION")
@@ -67,10 +68,10 @@ class CustomiseActivity : Activity() {
         val root = FrameLayout(this)
         root.background = BitmapDrawable(resources, look.deep).apply { setDither(true); gravity = Gravity.FILL }
         scroll = ScrollView(this).apply { isVerticalScrollBarEnabled = false; clipToPadding = false }
-        val c = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(16), dp(64), dp(16), dp(60)) }
+        val c = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL; setPadding(dp(16), dp(20), dp(16), dp(60)) }
         scroll.addView(c)
         root.addView(View(this).apply { setBackgroundColor(if (dark) 0x40000000 else 0x33FFFFFF) })
-        root.addView(scroll)
+        root.addView(scroll, FrameLayout.LayoutParams(-1, -1).apply { topMargin = bar() })
         setContentView(root)
 
         c.addView(text("NexaOS", 32f, true))
@@ -276,9 +277,14 @@ class CustomiseActivity : Activity() {
         val w = Switch(this@CustomiseActivity).apply {
             isChecked = v
             contentDescription = t
-            val st = arrayOf(intArrayOf(android.R.attr.state_checked), intArrayOf())
-            thumbTintList = ColorStateList.valueOf(Color.WHITE)
-            trackTintList = ColorStateList(st, intArrayOf(0xFF34C759.toInt(), if (dark) 0x80FFFFFF.toInt() else 0x80485468.toInt()))
+            fun track(c: Int) = GradientDrawable().apply { cornerRadius = dp(16).toFloat(); setColor(c); setSize(dp(52), dp(32)) }
+            trackDrawable = android.graphics.drawable.StateListDrawable().apply {
+                addState(intArrayOf(android.R.attr.state_checked), track(0xFF34C759.toInt()))
+                addState(intArrayOf(), track(if (dark) 0x4DFFFFFF else 0x4D485468))
+            }
+            thumbDrawable = android.graphics.drawable.InsetDrawable(GradientDrawable().apply { shape = GradientDrawable.OVAL; setColor(Color.WHITE); setSize(dp(26), dp(26)) }, dp(3))
+            switchMinWidth = dp(52)
+            background = null
             setOnCheckedChangeListener { _, on -> f(on) }
         }
         addView(w)

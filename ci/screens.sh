@@ -47,6 +47,6 @@ adb shell am start -n $P/.CustomiseActivity >/dev/null; sleep 4; shot x4_customi
 for i in 5 6 7 8; do adb shell input swipe $((W/2)) $((H*8/10)) $((W/2)) $((H*2/10)) 300; sleep 2; shot x${i}_customise; done
 adb shell dumpsys window windows | grep -i "nexa" > shots/windows.txt
 adb logcat -d -v brief AndroidRuntime:E '*:S' > shots/crashes.txt
-adb logcat -d -v brief | grep -i "nexa" | tail -400 > shots/log.txt
+adb logcat -d -v time | grep -i "nexa" | tail -600 > shots/log.txt
 ls -la shots; echo "--- crashes"; cat shots/crashes.txt | head -60
 exit 0

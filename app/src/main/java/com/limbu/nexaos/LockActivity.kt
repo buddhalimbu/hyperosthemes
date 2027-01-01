@@ -22,6 +22,7 @@ import kotlin.math.min
 class LockActivity : Activity() {
     companion object {
         private var live: WeakReference<LockActivity>? = null
+        val showing: Boolean get() = live?.get()?.isFinishing == false
         fun finishAll() { live?.get()?.finish() }
     }
 

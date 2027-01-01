@@ -34,9 +34,9 @@ class NexaService : IslandAccessibilityService() {
     private val screen = object : BroadcastReceiver() {
         override fun onReceive(c: Context, i: Intent) {
             when (i.action) {
-                Intent.ACTION_SCREEN_OFF -> { panels.close(false); panels.update(); showLock() }
-                Intent.ACTION_SCREEN_ON -> main.postDelayed({ panels.update() }, 300)
-                Intent.ACTION_USER_PRESENT -> { LockActivity.finishAll(); panels.update() }
+                Intent.ACTION_SCREEN_OFF -> { panels.close(false); panels.update(); for (t in longArrayOf(700, 1800, 5500)) main.postDelayed(lockSoon, t) }
+                Intent.ACTION_SCREEN_ON -> { lockSoon.run(); main.postDelayed({ panels.update() }, 300) }
+                Intent.ACTION_USER_PRESENT -> { main.removeCallbacks(lockSoon); if (!kg.isKeyguardLocked) LockActivity.finishAll(); main.postDelayed({ panels.update() }, 150) }
             }
         }
     }
@@ -51,8 +51,12 @@ class NexaService : IslandAccessibilityService() {
         Sys.watchTorch(this) {}
     }
 
+    private val kg by lazy { getSystemService(KeyguardManager::class.java) }
+    private val lockSoon = Runnable { showLock() }
+
+    /** Waits until Android has really locked the phone, so that its own lock screen is always behind this one. */
     private fun showLock() {
-        if (!Cfg.lock) return
+        if (!Cfg.lock || LockActivity.showing || !kg.isKeyguardLocked) return
         // Never cover a phone call.
         if (getSystemService(AudioManager::class.java).mode != AudioManager.MODE_NORMAL) return
         try {

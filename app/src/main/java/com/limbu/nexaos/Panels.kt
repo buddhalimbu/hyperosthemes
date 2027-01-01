@@ -85,17 +85,35 @@ class PanelHost(private val svc: NexaService) {
             MotionEvent.ACTION_MOVE -> {
                 val d = e.rawY - sy
                 if (!begun && d > 14 * svc.resources.displayMetrics.density) {
-                    val left = sx < size().x / 2f
-                    var n = left != Cfg.swap
-                    if (n && !Cfg.notifPanel) n = false
-                    if (!n && !Cfg.controlCentre) n = true
                     begun = true
-                    if (panel == null) show(n)
+                    if (panel == null) show(side())
                 }
                 if (begun) panel?.pull(d)
             }
-            MotionEvent.ACTION_UP, MotionEvent.ACTION_CANCEL -> if (begun) panel?.release(e.rawY - sy)
+            MotionEvent.ACTION_UP -> if (begun) panel?.release(e.rawY - sy)
+            // Some Android versions also give the swipe to their own shade and cancel ours.
+            // The swipe down had already started, so finish opening and put Android's shade away.
+            MotionEvent.ACTION_CANCEL -> {
+                val d = e.rawY - sy
+                android.util.Log.i("NexaPanel", "swipe cancelled by Android after $d px, begun=$begun")
+                if (begun || d > 4 * svc.resources.displayMetrics.density) {
+                    if (panel == null) show(side())
+                    panel?.settle(1f)
+                    hideShade()
+                }
+            }
         }
+    }
+
+    /** true = notifications, false = Control Centre */
+    private fun side(): Boolean {
+        val n = (sx < size().x / 2f) != Cfg.swap
+        return if (n) Cfg.notifPanel else !Cfg.controlCentre
+    }
+
+    private fun hideShade() {
+        if (Build.VERSION.SDK_INT < 31) return
+        for (t in longArrayOf(0, 180, 420)) main.postDelayed({ if (panel != null) svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_DISMISS_NOTIFICATION_SHADE) }, t)
     }
 
     fun show(notifications: Boolean) {

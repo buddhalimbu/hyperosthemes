@@ -72,7 +72,7 @@ object Icons {
         } catch (_: Exception) {
         }
         // System apps whose package differs between phones.
-        fun same(pkg: String, id: String) { byPkg.values.firstOrNull { it.id == id }?.let { byPkg.putIfAbsent(pkg, it) } }
+        fun same(pkg: String, id: String) { byPkg.values.firstOrNull { it.id == id }?.let { byPkg[pkg] = it } }
         same("com.google.android.deskclock", "clock"); same("com.android.deskclock", "clock")
         same("com.google.android.calendar", "calendar"); same("com.android.calendar", "calendar"); same("com.xiaomi.calendar", "calendar")
         same("com.android.settings", "settings"); same("com.android.camera2", "camera"); same("com.miui.gallery", "gallery")
@@ -192,6 +192,12 @@ object Icons {
 
     /** A soft light edge, brighter for the glass set. */
     private fun gloss(g: Canvas, layered: Boolean) {
+        if (layered) {
+            p.color = Color.WHITE
+            p.shader = LinearGradient(0f, 0f, 0f, S.toFloat(), intArrayOf(0x40FFFFFF, 0x0AFFFFFF, 0x00FFFFFF, 0x2EFFFFFF), floatArrayOf(0f, .34f, .7f, 1f), Shader.TileMode.CLAMP)
+            g.drawRoundRect(0f, 0f, S.toFloat(), S.toFloat(), S * .25f, S * .25f, p)
+            p.shader = null
+        }
         p.style = Paint.Style.STROKE
         p.strokeWidth = 2.4f
         p.shader = LinearGradient(0f, 0f, 0f, S.toFloat(), intArrayOf(if (layered) 0xB3FFFFFF.toInt() else 0x66FFFFFF, 0x14FFFFFF, if (layered) 0x73FFFFFF else 0x33FFFFFF),
