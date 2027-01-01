@@ -14,6 +14,7 @@ adb shell cmd notification post -S bigtext -t "Maya" m1 "'Dinner at 7 tonight?'"
 adb shell cmd notification post -t "Backup" m2 "'1,284 photos saved'" >/dev/null
 S=$(adb shell wm size | grep -o '[0-9]*x[0-9]*' | tail -1); H=${S#*x}; W=${S%x*}
 prefs() { # theme mode
+  adb shell cmd statusbar collapse
   adb shell am force-stop $P
   printf '<?xml version="1.0" encoding="utf-8" standalone="yes" ?>\n<map><string name="theme">%s</string><int name="mode" value="%s" /><boolean name="lock" value="true" /></map>\n' "$1" "$2" > /tmp/nexa.xml
   adb push /tmp/nexa.xml /data/local/tmp/nexa.xml >/dev/null

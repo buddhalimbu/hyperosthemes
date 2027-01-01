@@ -132,7 +132,8 @@ class LockView(private val act: LockActivity) : Canvas1080(act) {
                 if (lift > 340 || (lift > 60 && speed().second < -900)) act.unlock()
                 back()
             }
-            MotionEvent.ACTION_CANCEL -> back()
+            // Android may take over a swipe that has clearly started: still unlock.
+            MotionEvent.ACTION_CANCEL -> { if (lift > 40) act.unlock(); back() }
         }
         return true
     }

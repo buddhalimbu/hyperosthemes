@@ -246,6 +246,9 @@ class Painter(val ctx: Context, var look: Look) {
         val w = tp.measureText(s)
         path.rewind()
         tp.getTextPath(s, 0, s.length, x - w / 2, y + size * .36f, path)
+        // Joins the overlapping strokes of a number (like the 4) into one outline.
+        path.fillType = Path.FillType.WINDING
+        path.op(path, Path(path), Path.Op.UNION)
         val top = y - size * .38f
         val bot = y + size * .38f
         fill.shader = LinearGradient(0f, top, 0f, bot,

@@ -111,9 +111,11 @@ class PanelHost(private val svc: NexaService) {
         return if (n) Cfg.notifPanel else !Cfg.controlCentre
     }
 
+    private var shadeToo = false
     private fun hideShade() {
         if (Build.VERSION.SDK_INT < 31) return
-        for (t in longArrayOf(0, 180, 420)) main.postDelayed({ if (panel != null) svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_DISMISS_NOTIFICATION_SHADE) }, t)
+        shadeToo = true
+        for (t in longArrayOf(0, 180, 420, 900, 1700)) main.postDelayed({ if (panel != null) svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_DISMISS_NOTIFICATION_SHADE) }, t)
     }
 
     fun show(notifications: Boolean) {
@@ -148,6 +150,9 @@ class PanelHost(private val svc: NexaService) {
         panel = null
         v.stop()
         try { wm.removeView(v) } catch (_: Exception) {}
+        // Never leave Android's own shade open behind a closed panel.
+        if (shadeToo && Build.VERSION.SDK_INT >= 31) svc.performGlobalAction(AccessibilityService.GLOBAL_ACTION_DISMISS_NOTIFICATION_SHADE)
+        shadeToo = false
     }
 
     fun destroy() {
